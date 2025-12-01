@@ -1,0 +1,229 @@
+/* Footer Section */
+.footer-section {
+  background-color: #3d3d3d;
+  padding: 60px 40px 30px;
+  color: #fff;
+}
+
+.footer-container {
+  max-width: 1400px;
+  margin: 0 auto;
+  display: flex;
+  gap: 60px;
+  margin-bottom: 40px;
+  justify-content: space-between;
+  align-items: flex-start;
+}
+
+/* Left Section */
+.footer-left {
+  flex: 0 0 25%;
+}
+
+.footer-logo-section {
+  margin-bottom: 25px;
+}
+
+.footer-logo-text {
+  font-family: "Playfair Display", serif;
+  font-size: 24px;
+  font-weight: 700;
+  color: #fff;
+  margin: 0;
+}
+
+.footer-description {
+  font-size: 13px;
+  color: #ccc;
+  line-height: 1.8;
+  margin-bottom: 20px;
+}
+
+.footer-social-icons {
+  display: flex;
+  gap: 15px;
+}
+
+.footer-social-icon {
+  width: 32px;
+  height: 32px;
+  background-color: #ff6b35;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #fff;
+  transition: all 0.3s ease;
+  text-decoration: none;
+}
+
+.footer-social-icon:hover {
+  background-color: #ff7a18;
+  transform: scale(1.1);
+}
+
+.footer-social-icon svg {
+  width: 16px;
+  height: 16px;
+}
+
+/* Middle Section */
+.footer-middle {
+  flex: 0 0 30%;
+  display: flex;
+  gap: 50px;
+}
+
+.footer-links-column {
+  flex: 1;
+}
+
+.footer-column-title {
+  font-size: 14px;
+  font-weight: 600;
+  color: #fff;
+  margin-bottom: 20px;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.footer-links-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.footer-link {
+  font-size: 13px;
+  color: #ccc;
+  text-decoration: none;
+  transition: color 0.3s ease;
+}
+
+.footer-link:hover {
+  color: #ff6b35;
+}
+
+/* Right Section */
+.footer-right {
+  flex: 0 0 30%;
+}
+
+.footer-instagram-title {
+  font-size: 14px;
+  font-weight: 600;
+  color: #fff;
+  margin-bottom: 20px;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.footer-instagram-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 12px;
+}
+
+.instagram-image-wrapper {
+  width: 100%;
+  aspect-ratio: 1;
+  overflow: hidden;
+  border-radius: 4px;
+  /* reduced max-width to make images smaller */
+  max-width: 90px;
+}
+
+.instagram-image {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+/* Copyright */
+.footer-copyright {
+  border-top: 1px solid #555;
+  padding-top: 25px;
+  text-align: center;
+}
+
+.footer-copyright p {
+  font-size: 12px;
+  color: #999;
+  margin: 0;
+}
+
+/* Responsive */
+@media (max-width: 1024px) {
+  .footer-container {
+    gap: 40px;
+  }
+
+  .footer-left {
+    flex: 0 0 35%;
+  }
+
+  .footer-middle {
+    flex: 0 0 auto;
+    gap: 30px;
+  }
+
+  .footer-right {
+    flex: 0 0 auto;
+  }
+}
+
+@media (max-width: 768px) {
+  .footer-section {
+    padding: 40px 20px 20px;
+  }
+
+  .footer-container {
+    flex-direction: column;
+    gap: 40px;
+    margin-bottom: 30px;
+  }
+
+  .footer-left {
+    flex: 1;
+  }
+
+  .footer-middle {
+    flex: 1;
+    flex-direction: column;
+    gap: 30px;
+  }
+
+  .footer-right {
+    flex: 1;
+  }
+
+  .footer-instagram-grid {
+    grid-template-columns: repeat(4, 1fr);
+  }
+
+  .footer-logo-text {
+    font-size: 20px;
+  }
+}
+
+@media (max-width: 480px) {
+  .footer-section {
+    padding: 30px 15px 15px;
+  }
+
+  .footer-instagram-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .footer-middle {
+    gap: 20px;
+  }
+
+  .footer-social-icons {
+    gap: 10px;
+  }
+}
